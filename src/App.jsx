@@ -22,8 +22,8 @@ import "./App.css";
 // - author (email)
 // - content (comentário)
 // - createdAt (data de criação)
-
 // Dica: a data pode ser criada com new Date().
+
 
 // -----------------------------------------------------
 
